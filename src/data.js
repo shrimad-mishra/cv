@@ -1,17 +1,17 @@
 export const profile = {
   name: 'Shrimad Mishra',
-  role: 'Senior Software Engineer @ Exotel',
+  role: 'Software Engineer 3 @ Exotel',
   location: 'Bengaluru',
   headline: 'I build production AI voicebots and multi-agent systems.',
   summary:
-    "~5 years at Cogno AI / Exotel building high-scale, real-time backend systems. I started Exotel's voicebot from scratch and scaled it into a production-grade Go platform on LangGraph, MCP and Pipecat.",
+    "Software Engineer 3 with ~5 years at Cogno AI / Exotel building high-scale, real-time backend systems. I started the company's AI voicebot from scratch and scaled it into a production-grade Go platform on LangGraph multi-agent architecture, MCP and Pipecat, promoted to SE3 in Nov 2026 for that ownership.",
   tags: ['Generative AI', 'Voicebots', 'Multi-Agent Systems', 'LangGraph', 'Kubernetes', 'AWS', 'CI/CD'],
   email: 'mshrimad@gmail.com',
   linkedin: 'https://www.linkedin.com/in/shrimad-mishra',
   github: 'https://github.com/shrimad-mishra',
   resume: '/Shrimad_Mishra_Resume.pdf',
   photo: '/profile.webp',
-  education: 'B.E. Computer Science and Engineering, Dr. Ambedkar Institute of Technology',
+  education: 'B.E. Computer Science and Engineering, Dr. Ambedkar Institute of Technology (CGPA 8.8/10)',
 }
 
 export const stats = [
@@ -23,8 +23,17 @@ export const stats = [
 
 export const experience = [
   {
-    when: 'Oct 2024 – Present',
-    title: 'Senior Software Engineer',
+    when: 'Nov 2026 – Present',
+    title: 'Software Engineer 3',
+    company: 'Exotel · Bengaluru',
+    points: [
+      'Promoted from Software Engineer 2 for end-to-end ownership of the Voicebot platform and technical leadership on its LangGraph multi-agent architecture.',
+      'Continuing to lead the production AI voice agent platform (LangGraph, MCP, Pipecat) across conversation design, real-time streaming and multi-cloud infrastructure.',
+    ],
+  },
+  {
+    when: 'Oct 2024 – Nov 2026',
+    title: 'Software Engineer 2',
     company: 'Exotel · Bengaluru',
     points: [
       'Own the Voicebot end-to-end, scaling it from a Python/Django prototype into a production-grade Go service.',
@@ -54,6 +63,14 @@ export const experience = [
     company: 'Applex.in · Kolkata',
     points: [
       'Image-to-text extraction for the Snaplingo app (95% accuracy) and a computer-vision table detection module (90%+ parsing accuracy).',
+    ],
+  },
+  {
+    when: 'Mar 2020 – Apr 2020',
+    title: 'Python Developer Intern',
+    company: 'CodeSpeedy Technology · Bengaluru',
+    points: [
+      'Technical writer and Python developer for a programming tutorial site: published tutorials with working code on ML/NLP, automation, Django and Python/DSA.',
     ],
   },
 ]
@@ -99,8 +116,8 @@ export const certificates = [
 ]
 
 export const skills = [
-  { title: 'AI & Agentic Systems', items: 'LangGraph (multi-agent), LangChain, MCP, RAG, Vector Embeddings, BERT, Azure OpenAI, Prompt Engineering' },
-  { title: 'Voice & Real-Time', items: 'Pipecat, SIP, WebSockets, real-time media pipelines' },
-  { title: 'Languages & Backend', items: 'Go, Python, Java, JavaScript · Django, Flask, REST, Microservices, Kafka, Nginx, React' },
-  { title: 'Cloud, DevOps & Data', items: 'Docker, Kubernetes, AWS, Oracle OCI, CI/CD, Jenkins · PostgreSQL, Redis, OpenSearch, Airflow, Superset, Keycloak' },
+  { title: 'AI & Agentic Systems', items: 'LangGraph (multi-agent), LangChain, MCP, RAG, Vector Embeddings, BERT, Azure OpenAI, Prompt Engineering, N8N' },
+  { title: 'Voice & Real-Time', items: 'Pipecat, Telephony, SIP, VoIP, STT & TTS, WebSockets (WSS)' },
+  { title: 'Languages & Backend', items: 'Go, Python, Java, JavaScript, C++ · Django, Flask, REST, Microservices, Kafka, Nginx, React' },
+  { title: 'Cloud, DevOps & Data', items: 'Docker, Kubernetes, AWS, Oracle OCI, Azure, CI/CD, Jenkins, CDN · PostgreSQL, Redis, OpenSearch, Logstash, Filebeat, Airflow, Superset, Keycloak · Git, Jira, Linux' },
 ]
