@@ -121,3 +121,20 @@ export const skills = [
   { title: 'Languages & Backend', items: 'Go, Python, Java, JavaScript, C++ · Django, Flask, REST, Microservices, Kafka, Nginx, React' },
   { title: 'Cloud, DevOps & Data', items: 'Docker, Kubernetes, AWS, Oracle OCI, Azure, CI/CD, Jenkins, CDN · PostgreSQL, Redis, OpenSearch, Logstash, Filebeat, Airflow, Superset, Keycloak · Git, Jira, Linux' },
 ]
+
+// Recruiter-first summary: everything here is taken from the résumé.
+export const snapshot = {
+  glance: [
+    { k: 'Current role', v: 'Software Engineer 3, Exotel' },
+    { k: 'Experience', v: '~5 years, backend and AI' },
+    { k: 'Focus', v: 'Voicebots, multi-agent AI, real-time systems' },
+    { k: 'Education', v: 'B.E. CSE · CGPA 8.8/10' },
+  ],
+  shortlist: [
+    'Owns Exotel’s production AI voicebot: scaled from a Django prototype into a Go platform',
+    'Designed a LangGraph multi-agent supervisor architecture and added MCP tool integration',
+    'Shipped real-time voice with Pipecat and built the SIP connector for call media',
+    'Runs containerised multi-cloud infrastructure on AWS and OCI, with 50+ deploys a week',
+    'Promoted to SE3 in Nov 2026 for technical leadership on the voicebot platform',
+  ],
+}

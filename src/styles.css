@@ -27,3 +27,50 @@ body { @apply bg-ink text-slate-200 font-sans antialiased; }
 
 /* Hide the native cursor only when the custom cursor is active (fine pointer). */
 .custom-cursor, .custom-cursor * { cursor: none !important; }
+
+/* ---- Agent-platform look ---- */
+.aurora {
+  position: fixed; inset: -20%; z-index: 0; pointer-events: none; opacity: 0.55;
+  background:
+    radial-gradient(40% 35% at 20% 20%, rgba(94, 234, 212, 0.22), transparent 70%),
+    radial-gradient(35% 30% at 80% 10%, rgba(129, 140, 248, 0.24), transparent 70%),
+    radial-gradient(45% 40% at 60% 90%, rgba(236, 72, 153, 0.12), transparent 70%);
+  filter: blur(40px);
+  animation: aurora 18s ease-in-out infinite alternate;
+}
+@keyframes aurora {
+  0% { transform: translate3d(0, 0, 0) scale(1); }
+  100% { transform: translate3d(3%, -2%, 0) scale(1.08); }
+}
+
+.glass {
+  background: rgba(8, 8, 12, 0.6);
+  border: 1px solid var(--color-line);
+  backdrop-filter: blur(16px) saturate(140%);
+  -webkit-backdrop-filter: blur(16px) saturate(140%);
+}
+.card-surface {
+  background: linear-gradient(180deg, rgba(16, 16, 22, 0.75), rgba(8, 8, 12, 0.75));
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card-surface:hover { transform: translateY(-3px); box-shadow: 0 20px 50px -20px rgba(94, 234, 212, 0.35); }
+
+/* Gradient hairline border that lights up toward the top-left. */
+.glow-border { position: relative; }
+.glow-border::after {
+  content: ""; position: absolute; inset: 0; border-radius: inherit; padding: 1px; pointer-events: none;
+  background: linear-gradient(135deg, rgba(94, 234, 212, 0.55), rgba(255, 255, 255, 0.04) 35%, rgba(129, 140, 248, 0.55));
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor; mask-composite: exclude;
+}
+
+.grid-dots {
+  background-image: radial-gradient(rgba(148, 163, 184, 0.25) 1px, transparent 1px);
+  background-size: 14px 14px;
+}
+
+@keyframes fadeIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+@keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+@keyframes shimmer { from { background-position: 0% 50%; } to { background-position: 200% 50%; } }
